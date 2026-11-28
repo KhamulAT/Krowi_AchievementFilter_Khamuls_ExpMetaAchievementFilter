@@ -14,6 +14,8 @@ function GetMNToyAchievements()
             62126, -- Treasures of Voidstorm
             63662, -- Student of Hissstory
             63167, -- Tour of Duty: The Coiled Isle
+            64464, -- Stories Shared
+            64465, -- The Tale Complete
         }
 
     -- Return flat structure if set
@@ -51,6 +53,15 @@ function GetMNToyAchievements()
     local ACMList = KAF_Cat(_G.EXPANSION_NAME11) -- Midnight
         :Insert(ACMList_Zones)
         :Insert(ACMList_Dungeons)
+
+    -- Talebound (12.1.7)
+    if Utilities:AchievementExists(64464) then
+        KAF_Sub(ACMList, Utilities:GetAchievementCategoryNameByCategoryID(15625)) -- Talebound
+            :Ids{
+                64464, -- Stories Shared
+                64465, -- The Tale Complete
+            }
+    end
 
     return ACMList
 end

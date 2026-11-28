@@ -16,6 +16,7 @@ function GetFeatsOfStrengthAndLegacyMountAchievements()
             41779, -- Master of the Turbulent Timeways III
             61394, -- Master of the Turbulent Timeways IV
             61463, -- Master of the Turbulent Timeways V
+            64207, -- Master of the Turbulent Timeways VI
         }
 
     -- Return flat structure if set
@@ -44,6 +45,7 @@ function GetFeatsOfStrengthAndLegacyMountAchievements()
             41779, -- Master of the Turbulent Timeways III
             61394, -- Master of the Turbulent Timeways IV
             61463, -- Master of the Turbulent Timeways V
+            64207, -- Master of the Turbulent Timeways VI
         }
 
     local ACMList = KAF_Cat(Utilities:GetAchievementCategoryNameByCategoryID(81) .. " & " .. Utilities:GetAchievementCategoryNameByCategoryID(15176)) -- Feats of Strength & Legacy
