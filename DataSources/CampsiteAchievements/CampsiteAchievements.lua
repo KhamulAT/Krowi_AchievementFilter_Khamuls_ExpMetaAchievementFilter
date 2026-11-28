@@ -14,10 +14,17 @@ local Source = {
 local function BuildInjection(L)
   local injection = KrowiAF.NewInjection(TARGET_CATEGORY_ID)
 
-  injection:Insert(
-    KAF_CatPlain(L["Khamul's Campsite Achievement List"])
-      :Insert(GetTWWCampsiteList())
-  )
+  local list = KAF_CatPlain(L["Khamul's Campsite Achievement List"])
+    :Insert(GetTWWCampsiteList())
+
+  -- 12.1.7: the category name comes from the reward text, which the client
+  -- only knows once the achievement exists
+  local Utilities = Addon:GetModule("Utilities")
+  if Utilities:AchievementExists(63776) then
+    list:Insert(GetMNCampsiteList())
+  end
+
+  injection:Insert(list)
 
   return injection
 end

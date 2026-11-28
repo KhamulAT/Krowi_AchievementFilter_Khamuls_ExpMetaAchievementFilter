@@ -1,6 +1,6 @@
-## Interface: 120100, 120105
+## Interface: 120105, 120107
 ## Title: Krowi's |cFF1D92C2AF|r - Khamuls Collections Plugin
-## Version: 3.0.2
+## Version: 3.1.0
 ## Author: Khamûl-Antonidas
 ## X-Email: khamul.antonidas@gmail.com
 ## Notes: Adds additional categories to the special tab (Campsites, Decors, Meta Mounts, Pets, Toys)

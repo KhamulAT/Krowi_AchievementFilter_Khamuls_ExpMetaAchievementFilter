@@ -88,6 +88,10 @@ function GetHousingMN()
         63452, -- Fangs for the Memories
         63453, -- One, Two, Ral'kala's Coming for You
         63454, -- Nine, Ten, Never Sleep Again
+        63604, -- Lorewalking: Tyr
+        63691, -- Lorewalking: Thrall
+        63710, -- Lorewalking: Titans
+        63712, -- Lorewalking: Jaina
     }
 
     -- Return flat structure if set
@@ -218,6 +222,10 @@ function GetHousingMN()
     local ACMList_Lorewalking = KAF_CatChain(Utilities:GetAchievementCategoryNameByCategoryID(15552)) -- Lorewalking
         :Ids{
             61442, -- Lorewalking: The Loa
+            63604, -- Lorewalking: Tyr
+            63691, -- Lorewalking: Thrall
+            63710, -- Lorewalking: Titans
+            63712, -- Lorewalking: Jaina
         }
 
     local ACMList = KAF_CatChain(_G.EXPANSION_NAME11) -- Midnight
